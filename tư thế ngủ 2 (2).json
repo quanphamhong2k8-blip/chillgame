@@ -1,0 +1,136 @@
+{
+  "type": "bone-anim",
+  "version": 1,
+  "locks": {
+    "mixamorigLeftArm": [
+      -0.045382,
+      0.655728,
+      0.454593,
+      0.601088
+    ],
+    "mixamorigRightArm": [
+      0.154644,
+      -0.220243,
+      -0.514269,
+      0.814314
+    ],
+    "mixamorigLeftHand": [
+      0.183776,
+      -0.244827,
+      0.033206,
+      0.951415
+    ],
+    "mixamorigRightHand": [
+      0.472875,
+      -0.403487,
+      -0.258621,
+      0.739393
+    ],
+    "mixamorigLeftForeArm": [
+      -0.669514,
+      -0.102534,
+      0.482984,
+      0.554945
+    ],
+    "mixamorigRightForeArm": [
+      0.277657,
+      0.194685,
+      -0.650354,
+      0.67974
+    ],
+    "mixamorigNeck": [
+      -0.034948,
+      -0.041771,
+      0.0003,
+      0.998516
+    ],
+    "mixamorigSpine2": [
+      -0.006827,
+      0.007949,
+      0.00923,
+      0.999903
+    ],
+    "mixamorigRightHandPinky2": [
+      0.203648,
+      0.082263,
+      0.088238,
+      0.971584
+    ],
+    "mixamorigRightHandPinky1": [
+      0.31422,
+      0.142715,
+      0.051253,
+      0.937162
+    ],
+    "mixamorigLeftHandPinky2": [
+      0.298256,
+      -0.069479,
+      -0.025294,
+      0.951618
+    ],
+    "mixamorigLeftHandRing2": [
+      0.345712,
+      -0.07197,
+      -0.017219,
+      0.935418
+    ],
+    "mixamorigLeftHandMiddle2": [
+      0.335048,
+      -0.088446,
+      -0.021827,
+      0.937786
+    ],
+    "mixamorigLeftHandIndex2": [
+      0.160783,
+      -0.046901,
+      -0.095597,
+      0.981229
+    ],
+    "mixamorigLeftHandIndex1": [
+      0.125386,
+      -0.032638,
+      0.054213,
+      0.990088
+    ],
+    "mixamorigLeftHandRing1": [
+      0.214206,
+      -0.026998,
+      0.008909,
+      0.976375
+    ],
+    "mixamorigLeftHandPinky1": [
+      0.276661,
+      -0.021489,
+      0.00931,
+      0.960682
+    ],
+    "mixamorigLeftHandThumb2": [
+      -0.056891,
+      0.027561,
+      -0.184541,
+      0.98079
+    ],
+    "mixamorigRightHandRing1": [
+      0.177319,
+      0.024557,
+      0.003718,
+      0.98384
+    ],
+    "mixamorigRightHandMiddle1": [
+      0.199478,
+      0.028893,
+      -0.050795,
+      0.978159
+    ],
+    "mixamorigRightHandMiddle3": [
+      0.368498,
+      0.057378,
+      -0.026178,
+      0.927487
+    ]
+  },
+  "clip": "ngoicauca",
+  "time": 4.1791,
+  "loop": true,
+  "speed": 1
+}
